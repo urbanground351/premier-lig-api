@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T19:36:10.626319",
+  "last_updated": "2026-11-29T05:53:22.760462",
   "source": "Kambi CDN (Genişletilmiş İngiltere Ağı)",
   "matches": [
     {
@@ -8,7 +8,15 @@
       "away": "Liverpool",
       "time": "15:00",
       "date": "29.11.2026",
-      "odds": "MS1: 4.80 | X: 3.75 | MS2: 1.77"
+      "odds": "MS1: 4.60 | X: 3.90 | MS2: 1.76"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Manchester United U21",
+      "away": "Crystal Palace U21",
+      "time": "17:00",
+      "date": "29.11.2026",
+      "odds": "MS1: 1.38 | X: 4.90 | MS2: 5.10"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -24,7 +32,7 @@
       "away": "Hull City",
       "time": "17:05",
       "date": "29.11.2026",
-      "odds": "MS1: 1.85 | X: 3.75 | MS2: 4.10"
+      "odds": "MS1: 1.85 | X: 3.70 | MS2: 4.10"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -40,7 +48,7 @@
       "away": "Tottenham",
       "time": "17:05",
       "date": "29.11.2026",
-      "odds": "MS1: 3.85 | X: 3.45 | MS2: 2.00"
+      "odds": "MS1: 3.95 | X: 3.45 | MS2: 1.95"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -48,7 +56,23 @@
       "away": "Manchester City",
       "time": "19:30",
       "date": "29.11.2026",
-      "odds": "MS1: 1.97 | X: 3.65 | MS2: 3.75"
+      "odds": "MS1: 1.97 | X: 3.60 | MS2: 3.75"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Warrington Town FC",
+      "away": "Bury",
+      "time": "22:45",
+      "date": "01.12.2026",
+      "odds": "MS1: 3.00 | X: 3.40 | MS2: 1.97"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Bishop's Stortford FC",
+      "away": "Stourbridge",
+      "time": "22:45",
+      "date": "01.12.2026",
+      "odds": "MS1: 2.80 | X: 3.45 | MS2: 2.14"
     },
     {
       "league": "İngiltere Premier Lig",
