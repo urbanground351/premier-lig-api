@@ -1,62 +1,14 @@
 {
-  "last_updated": "2026-12-05T06:19:25.903735",
+  "last_updated": "2026-12-05T19:55:57.492984",
   "source": "Kambi CDN (Genişletilmiş İngiltere Ağı)",
   "matches": [
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Chelsea",
-      "away": "Liverpool",
-      "time": "15:30",
-      "date": "05.12.2026",
-      "odds": "MS1: 3.50 | X: 3.90 | MS2: 1.95"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Manchester United",
-      "away": "Coventry City",
-      "time": "18:00",
-      "date": "05.12.2026",
-      "odds": "MS1: 1.50 | X: 4.70 | MS2: 5.80"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Aston Villa",
-      "away": "Crystal Palace",
-      "time": "18:00",
-      "date": "05.12.2026",
-      "odds": "MS1: 1.65 | X: 4.10 | MS2: 5.00"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Bournemouth",
-      "away": "Hull City",
-      "time": "18:00",
-      "date": "05.12.2026",
-      "odds": "MS1: 1.36 | X: 5.20 | MS2: 8.00"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Leeds United",
-      "away": "Ipswich Town",
-      "time": "18:00",
-      "date": "05.12.2026",
-      "odds": "MS1: 1.45 | X: 4.60 | MS2: 7.00"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Nottingham Forest",
-      "away": "Brighton",
-      "time": "20:30",
-      "date": "05.12.2026",
-      "odds": "MS1: 3.00 | X: 3.45 | MS2: 2.33"
-    },
     {
       "league": "İngiltere Premier Lig",
       "home": "Brentford",
       "away": "Manchester City",
       "time": "23:00",
       "date": "05.12.2026",
-      "odds": "MS1: 3.50 | X: 3.85 | MS2: 1.98"
+      "odds": "MS1: 3.50 | X: 3.80 | MS2: 1.98"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -64,7 +16,7 @@
       "away": "Sunderland",
       "time": "17:00",
       "date": "06.12.2026",
-      "odds": "MS1: 1.74 | X: 3.80 | MS2: 4.70"
+      "odds": "MS1: 1.73 | X: 3.85 | MS2: 4.70"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -80,7 +32,7 @@
       "away": "Arsenal",
       "time": "19:30",
       "date": "06.12.2026",
-      "odds": "MS1: 3.80 | X: 3.50 | MS2: 1.98"
+      "odds": "MS1: 3.90 | X: 3.55 | MS2: 1.95"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -112,7 +64,7 @@
       "away": "Leeds United",
       "time": "18:00",
       "date": "12.12.2026",
-      "odds": "MS1: 1.67 | X: 4.10 | MS2: 5.20"
+      "odds": "MS1: 1.74 | X: 4.00 | MS2: 4.75"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -136,7 +88,7 @@
       "away": "Everton",
       "time": "17:00",
       "date": "13.12.2026",
-      "odds": "MS1: 1.64 | X: 4.20 | MS2: 5.40"
+      "odds": "MS1: 1.64 | X: 4.10 | MS2: 5.10"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -160,7 +112,7 @@
       "away": "Manchester United",
       "time": "22:00",
       "date": "13.12.2026",
-      "odds": "MS1: 3.55 | X: 3.95 | MS2: 2.00"
+      "odds": "MS1: 3.35 | X: 3.80 | MS2: 2.05"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -168,7 +120,7 @@
       "away": "Tottenham",
       "time": "23:00",
       "date": "14.12.2026",
-      "odds": "MS1: 5.20 | X: 4.25 | MS2: 1.65"
+      "odds": "MS1: 5.00 | X: 4.20 | MS2: 1.68"
     }
   ]
 }
