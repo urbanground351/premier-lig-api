@@ -1,7 +1,23 @@
 {
-  "last_updated": "2026-12-06T19:55:45.219897",
+  "last_updated": "2026-12-07T06:32:22.488099",
   "source": "Kambi CDN (Genişletilmiş İngiltere Ağı)",
   "matches": [
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Plymouth Argyle U21",
+      "away": "Bournemouth U21",
+      "time": "22:00",
+      "date": "07.12.2026",
+      "odds": "MS1: 4.90 | X: 4.70 | MS2: 1.41"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Preston North End Reserves",
+      "away": "Burnley U21",
+      "time": "22:00",
+      "date": "07.12.2026",
+      "odds": "MS1: 2.60 | X: 3.95 | MS2: 2.02"
+    },
     {
       "league": "İngiltere Premier Lig",
       "home": "Redditch",
@@ -40,7 +56,7 @@
       "away": "Brentford",
       "time": "18:00",
       "date": "12.12.2026",
-      "odds": "MS1: 2.65 | X: 3.65 | MS2: 2.60"
+      "odds": "MS1: 2.75 | X: 3.65 | MS2: 2.43"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -48,7 +64,7 @@
       "away": "Newcastle United",
       "time": "18:00",
       "date": "12.12.2026",
-      "odds": "MS1: 3.20 | X: 3.80 | MS2: 2.18"
+      "odds": "MS1: 3.20 | X: 3.65 | MS2: 2.15"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -72,7 +88,7 @@
       "away": "Bournemouth",
       "time": "17:00",
       "date": "13.12.2026",
-      "odds": "MS1: 1.55 | X: 4.50 | MS2: 6.00"
+      "odds": "MS1: 1.56 | X: 4.30 | MS2: 5.60"
     },
     {
       "league": "İngiltere Premier Lig",
