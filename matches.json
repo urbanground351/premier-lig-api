@@ -1,31 +1,7 @@
 {
-  "last_updated": "2026-12-07T06:32:22.488099",
+  "last_updated": "2026-12-08T01:23:26.213930",
   "source": "Kambi CDN (Genişletilmiş İngiltere Ağı)",
   "matches": [
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Plymouth Argyle U21",
-      "away": "Bournemouth U21",
-      "time": "22:00",
-      "date": "07.12.2026",
-      "odds": "MS1: 4.90 | X: 4.70 | MS2: 1.41"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Preston North End Reserves",
-      "away": "Burnley U21",
-      "time": "22:00",
-      "date": "07.12.2026",
-      "odds": "MS1: 2.60 | X: 3.95 | MS2: 2.02"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Redditch",
-      "away": "Banbury United FC",
-      "time": "22:45",
-      "date": "07.12.2026",
-      "odds": "MS1: 2.02 | X: 3.25 | MS2: 3.15"
-    },
     {
       "league": "İngiltere Premier Lig",
       "home": "Alvechurch FC",
@@ -40,7 +16,7 @@
       "away": "Halesowen Town",
       "time": "22:45",
       "date": "08.12.2026",
-      "odds": "MS1: 2.35 | X: 3.35 | MS2: 2.55"
+      "odds": "MS1: 2.70 | X: 3.50 | MS2: 2.14"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -48,7 +24,7 @@
       "away": "Workington",
       "time": "22:45",
       "date": "08.12.2026",
-      "odds": "MS1: 2.48 | X: 3.30 | MS2: 2.32"
+      "odds": "MS1: 2.12 | X: 3.35 | MS2: 2.70"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -56,7 +32,7 @@
       "away": "Brentford",
       "time": "18:00",
       "date": "12.12.2026",
-      "odds": "MS1: 2.75 | X: 3.65 | MS2: 2.43"
+      "odds": "MS1: 2.80 | X: 3.60 | MS2: 2.38"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -64,7 +40,7 @@
       "away": "Newcastle United",
       "time": "18:00",
       "date": "12.12.2026",
-      "odds": "MS1: 3.20 | X: 3.65 | MS2: 2.15"
+      "odds": "MS1: 3.35 | X: 3.75 | MS2: 2.06"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -72,7 +48,7 @@
       "away": "Leeds United",
       "time": "18:00",
       "date": "12.12.2026",
-      "odds": "MS1: 1.76 | X: 3.85 | MS2: 4.50"
+      "odds": "MS1: 1.78 | X: 3.90 | MS2: 4.30"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -80,7 +56,7 @@
       "away": "Chelsea",
       "time": "20:30",
       "date": "12.12.2026",
-      "odds": "MS1: 1.50 | X: 4.70 | MS2: 5.75"
+      "odds": "MS1: 1.53 | X: 4.70 | MS2: 5.50"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -88,7 +64,7 @@
       "away": "Bournemouth",
       "time": "17:00",
       "date": "13.12.2026",
-      "odds": "MS1: 1.56 | X: 4.30 | MS2: 5.60"
+      "odds": "MS1: 1.60 | X: 4.10 | MS2: 5.50"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -96,7 +72,7 @@
       "away": "Everton",
       "time": "17:00",
       "date": "13.12.2026",
-      "odds": "MS1: 1.63 | X: 4.00 | MS2: 5.20"
+      "odds": "MS1: 1.66 | X: 4.10 | MS2: 4.80"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -104,7 +80,7 @@
       "away": "Nottingham Forest",
       "time": "17:00",
       "date": "13.12.2026",
-      "odds": "MS1: 3.20 | X: 3.35 | MS2: 2.35"
+      "odds": "MS1: 3.25 | X: 3.20 | MS2: 2.33"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -112,7 +88,7 @@
       "away": "Aston Villa",
       "time": "19:30",
       "date": "13.12.2026",
-      "odds": "MS1: 3.75 | X: 3.90 | MS2: 1.96"
+      "odds": "MS1: 3.70 | X: 3.80 | MS2: 1.93"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -120,7 +96,7 @@
       "away": "Manchester United",
       "time": "22:00",
       "date": "13.12.2026",
-      "odds": "MS1: 3.35 | X: 3.80 | MS2: 2.05"
+      "odds": "MS1: 3.35 | X: 3.80 | MS2: 2.04"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -128,7 +104,87 @@
       "away": "Tottenham",
       "time": "23:00",
       "date": "14.12.2026",
-      "odds": "MS1: 4.60 | X: 3.90 | MS2: 1.73"
+      "odds": "MS1: 4.50 | X: 3.85 | MS2: 1.76"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Brentford",
+      "away": "Newcastle United",
+      "time": "15:30",
+      "date": "19.12.2026",
+      "odds": "MS1: 1.80 | X: 4.20 | MS2: 3.90"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Manchester City",
+      "away": "Hull City",
+      "time": "18:00",
+      "date": "19.12.2026",
+      "odds": "MS1: 1.19 | X: 7.50 | MS2: 13.00"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Leeds United",
+      "away": "Fulham",
+      "time": "18:00",
+      "date": "19.12.2026",
+      "odds": "MS1: 1.87 | X: 3.70 | MS2: 4.10"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Bournemouth",
+      "away": "Coventry City",
+      "time": "18:00",
+      "date": "19.12.2026",
+      "odds": "MS1: 1.45 | X: 4.90 | MS2: 7.00"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Liverpool",
+      "away": "Tottenham",
+      "time": "20:30",
+      "date": "19.12.2026",
+      "odds": "MS1: 1.81 | X: 4.10 | MS2: 4.20"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Nottingham Forest",
+      "away": "Everton",
+      "time": "17:00",
+      "date": "20.12.2026",
+      "odds": "MS1: 2.04 | X: 3.45 | MS2: 3.70"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "time": "17:00",
+      "date": "20.12.2026",
+      "odds": "MS1: 2.06 | X: 3.45 | MS2: 3.60"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Brighton",
+      "away": "Ipswich Town",
+      "time": "17:00",
+      "date": "20.12.2026",
+      "odds": "MS1: 1.38 | X: 5.00 | MS2: 7.50"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "time": "19:30",
+      "date": "20.12.2026",
+      "odds": "MS1: 1.44 | X: 4.90 | MS2: 6.75"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "time": "23:00",
+      "date": "21.12.2026",
+      "odds": "MS1: 1.97 | X: 3.90 | MS2: 3.50"
     }
   ]
 }
