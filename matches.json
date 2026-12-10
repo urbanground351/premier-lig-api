@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T09:56:52.140132",
+  "last_updated": "2026-12-10T02:29:45.594308",
   "source": "Kambi CDN (Genişletilmiş İngiltere Ağı)",
   "matches": [
     {
@@ -8,7 +8,7 @@
       "away": "Cleethorpes Town",
       "time": "22:45",
       "date": "11.12.2026",
-      "odds": "MS1: 2.32 | X: 3.10 | MS2: 2.60"
+      "odds": "MS1: 2.28 | X: 3.20 | MS2: 2.60"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -16,7 +16,23 @@
       "away": "Brentford",
       "time": "18:00",
       "date": "12.12.2026",
-      "odds": "MS1: 2.80 | X: 3.60 | MS2: 2.38"
+      "odds": "MS1: 2.95 | X: 3.50 | MS2: 2.33"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Leiston FC",
+      "away": "Banbury United FC",
+      "time": "18:00",
+      "date": "12.12.2026",
+      "odds": "MS1: 2.18 | X: 3.25 | MS2: 2.85"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Leamington FC",
+      "away": "Bishop's Stortford FC",
+      "time": "18:00",
+      "date": "12.12.2026",
+      "odds": "MS1: 1.91 | X: 3.45 | MS2: 3.25"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -40,7 +56,7 @@
       "away": "Chelsea",
       "time": "20:30",
       "date": "12.12.2026",
-      "odds": "MS1: 1.53 | X: 4.70 | MS2: 5.50"
+      "odds": "MS1: 1.56 | X: 4.60 | MS2: 5.20"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -72,7 +88,7 @@
       "away": "Aston Villa",
       "time": "19:30",
       "date": "13.12.2026",
-      "odds": "MS1: 3.70 | X: 3.85 | MS2: 1.92"
+      "odds": "MS1: 3.60 | X: 3.75 | MS2: 1.97"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -152,7 +168,7 @@
       "away": "Ipswich Town",
       "time": "17:00",
       "date": "20.12.2026",
-      "odds": "MS1: 1.38 | X: 5.10 | MS2: 7.50"
+      "odds": "MS1: 1.40 | X: 5.10 | MS2: 8.00"
     },
     {
       "league": "İngiltere Premier Lig",
