@@ -1,22 +1,22 @@
 {
-  "last_updated": "2026-12-11T05:23:38.326211",
+  "last_updated": "2026-12-12T05:13:58.991807",
   "source": "Kambi CDN (Genişletilmiş İngiltere Ağı)",
   "matches": [
     {
       "league": "İngiltere Premier Lig",
-      "home": "Middlesbrough U21",
-      "away": "Leicester City U21",
-      "time": "22:00",
-      "date": "11.12.2026",
-      "odds": "MS1: 1.63 | X: 4.10 | MS2: 3.75"
+      "home": "Wycombe Wanderers U21",
+      "away": "Hull City U21",
+      "time": "14:00",
+      "date": "12.12.2026",
+      "odds": "MS1: 3.65 | X: 3.70 | MS2: 1.71"
     },
     {
       "league": "İngiltere Premier Lig",
-      "home": "Curzon Ashton",
-      "away": "Cleethorpes Town",
-      "time": "22:45",
-      "date": "11.12.2026",
-      "odds": "MS1: 2.35 | X: 3.00 | MS2: 2.60"
+      "home": "Southampton U21",
+      "away": "Stoke City U21",
+      "time": "15:00",
+      "date": "12.12.2026",
+      "odds": "MS1: 1.29 | X: 5.10 | MS2: 6.50"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -24,7 +24,7 @@
       "away": "Brentford",
       "time": "18:00",
       "date": "12.12.2026",
-      "odds": "MS1: 3.05 | X: 3.50 | MS2: 2.28"
+      "odds": "MS1: 3.15 | X: 3.55 | MS2: 2.20"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -32,7 +32,15 @@
       "away": "Banbury United FC",
       "time": "18:00",
       "date": "12.12.2026",
-      "odds": "MS1: 2.18 | X: 3.25 | MS2: 2.85"
+      "odds": "MS1: 1.90 | X: 3.35 | MS2: 3.35"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Sholing FC",
+      "away": "Hanworth Villa",
+      "time": "18:00",
+      "date": "12.12.2026",
+      "odds": "MS1: 2.28 | X: 3.45 | MS2: 2.50"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -44,11 +52,19 @@
     },
     {
       "league": "İngiltere Premier Lig",
+      "home": "Stanway Rovers",
+      "away": "St Albans City",
+      "time": "18:00",
+      "date": "12.12.2026",
+      "odds": "MS1: 6.10 | X: 4.50 | MS2: 1.32"
+    },
+    {
+      "league": "İngiltere Premier Lig",
       "home": "Ipswich Town",
       "away": "Newcastle United",
       "time": "18:00",
       "date": "12.12.2026",
-      "odds": "MS1: 3.35 | X: 3.70 | MS2: 2.06"
+      "odds": "MS1: 3.55 | X: 3.65 | MS2: 2.02"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -56,7 +72,7 @@
       "away": "Leeds United",
       "time": "18:00",
       "date": "12.12.2026",
-      "odds": "MS1: 1.78 | X: 3.90 | MS2: 4.30"
+      "odds": "MS1: 1.92 | X: 3.70 | MS2: 3.85"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -64,7 +80,7 @@
       "away": "Chelsea",
       "time": "20:30",
       "date": "12.12.2026",
-      "odds": "MS1: 1.55 | X: 4.70 | MS2: 5.20"
+      "odds": "MS1: 1.60 | X: 4.40 | MS2: 5.10"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -72,7 +88,7 @@
       "away": "Bournemouth",
       "time": "17:00",
       "date": "13.12.2026",
-      "odds": "MS1: 1.60 | X: 4.10 | MS2: 5.40"
+      "odds": "MS1: 1.60 | X: 4.20 | MS2: 5.40"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -80,7 +96,7 @@
       "away": "Everton",
       "time": "17:00",
       "date": "13.12.2026",
-      "odds": "MS1: 1.66 | X: 4.10 | MS2: 4.90"
+      "odds": "MS1: 1.72 | X: 3.95 | MS2: 4.60"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -88,7 +104,7 @@
       "away": "Nottingham Forest",
       "time": "17:00",
       "date": "13.12.2026",
-      "odds": "MS1: 3.50 | X: 3.15 | MS2: 2.20"
+      "odds": "MS1: 3.80 | X: 3.15 | MS2: 2.12"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -96,7 +112,7 @@
       "away": "Aston Villa",
       "time": "19:30",
       "date": "13.12.2026",
-      "odds": "MS1: 3.55 | X: 3.70 | MS2: 2.00"
+      "odds": "MS1: 3.60 | X: 3.70 | MS2: 2.00"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -104,7 +120,7 @@
       "away": "Manchester United",
       "time": "22:00",
       "date": "13.12.2026",
-      "odds": "MS1: 3.35 | X: 3.85 | MS2: 2.02"
+      "odds": "MS1: 3.15 | X: 3.80 | MS2: 2.14"
     },
     {
       "league": "İngiltere Premier Lig",
