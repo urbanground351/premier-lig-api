@@ -1,7 +1,39 @@
 {
-  "last_updated": "2026-12-17T17:42:02.332924",
+  "last_updated": "2026-12-18T04:09:28.683935",
   "source": "Kambi CDN (Genişletilmiş İngiltere Ağı)",
   "matches": [
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Norwich City U21",
+      "away": "Ipswich Town U21",
+      "time": "16:00",
+      "date": "18.12.2026",
+      "odds": "MS1: 1.67 | X: 4.10 | MS2: 3.45"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Southampton U21",
+      "away": "Manchester United U21",
+      "time": "22:00",
+      "date": "18.12.2026",
+      "odds": "MS1: 2.20 | X: 3.65 | MS2: 2.48"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Burnley U21",
+      "away": "Middlesbrough U21",
+      "time": "22:00",
+      "date": "18.12.2026",
+      "odds": "MS1: 2.55 | X: 3.40 | MS2: 2.23"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Stoke City U21",
+      "away": "Blackburn Rovers U21",
+      "time": "22:00",
+      "date": "18.12.2026",
+      "odds": "MS1: 2.55 | X: 3.55 | MS2: 2.20"
+    },
     {
       "league": "İngiltere Premier Lig",
       "home": "West Ham U21",
@@ -9,6 +41,30 @@
       "time": "22:00",
       "date": "18.12.2026",
       "odds": "MS1: 1.98 | X: 3.75 | MS2: 2.80"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Arsenal U21",
+      "away": "Manchester City U21",
+      "time": "22:00",
+      "date": "18.12.2026",
+      "odds": "MS1: 4.10 | X: 4.50 | MS2: 1.50"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Avro FC",
+      "away": "Warrington Rylands 1906 FC",
+      "time": "22:45",
+      "date": "18.12.2026",
+      "odds": "MS1: 2.20 | X: 3.40 | MS2: 2.60"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Welling United",
+      "away": "Brentwood Town",
+      "time": "22:45",
+      "date": "18.12.2026",
+      "odds": "MS1: 1.55 | X: 3.85 | MS2: 4.35"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -24,7 +80,7 @@
       "away": "Hull City",
       "time": "18:00",
       "date": "19.12.2026",
-      "odds": "MS1: 1.24 | X: 6.75 | MS2: 10.50"
+      "odds": "MS1: 1.23 | X: 7.00 | MS2: 10.50"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -56,7 +112,7 @@
       "away": "Tottenham",
       "time": "20:30",
       "date": "19.12.2026",
-      "odds": "MS1: 1.87 | X: 3.80 | MS2: 3.95"
+      "odds": "MS1: 1.83 | X: 3.85 | MS2: 4.10"
     },
     {
       "league": "İngiltere Premier Lig",
