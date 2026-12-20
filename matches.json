@@ -1,38 +1,14 @@
 {
-  "last_updated": "2026-12-20T03:51:33.565922",
+  "last_updated": "2026-12-20T16:54:37.273576",
   "source": "Kambi CDN (Genişletilmiş İngiltere Ağı)",
   "matches": [
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Nottingham Forest",
-      "away": "Everton",
-      "time": "17:00",
-      "date": "20.12.2026",
-      "odds": "MS1: 2.17 | X: 3.40 | MS2: 3.40"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Sunderland",
-      "away": "Crystal Palace",
-      "time": "17:00",
-      "date": "20.12.2026",
-      "odds": "MS1: 2.28 | X: 3.45 | MS2: 3.10"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Brighton",
-      "away": "Ipswich Town",
-      "time": "17:00",
-      "date": "20.12.2026",
-      "odds": "MS1: 1.30 | X: 5.75 | MS2: 9.00"
-    },
     {
       "league": "İngiltere Premier Lig",
       "home": "Arsenal",
       "away": "Manchester United",
       "time": "19:30",
       "date": "20.12.2026",
-      "odds": "MS1: 1.36 | X: 5.50 | MS2: 7.50"
+      "odds": "MS1: 1.18 | X: 6.75 | MS2: 13.00"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -41,6 +17,14 @@
       "time": "22:00",
       "date": "21.12.2026",
       "odds": "MS1: 1.68 | X: 3.85 | MS2: 3.60"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Redditch",
+      "away": "Worcester City",
+      "time": "22:45",
+      "date": "21.12.2026",
+      "odds": "MS1: 2.08 | X: 3.25 | MS2: 3.05"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -96,7 +80,7 @@
       "away": "Liverpool",
       "time": "20:30",
       "date": "26.12.2026",
-      "odds": "MS1: 5.20 | X: 4.20 | MS2: 1.62"
+      "odds": "MS1: 5.50 | X: 4.35 | MS2: 1.61"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -104,7 +88,7 @@
       "away": "Manchester City",
       "time": "23:00",
       "date": "26.12.2026",
-      "odds": "MS1: 3.85 | X: 4.10 | MS2: 1.83"
+      "odds": "MS1: 3.90 | X: 4.10 | MS2: 1.81"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -120,7 +104,7 @@
       "away": "Nottingham Forest",
       "time": "19:30",
       "date": "27.12.2026",
-      "odds": "MS1: 2.10 | X: 3.80 | MS2: 3.40"
+      "odds": "MS1: 2.10 | X: 3.65 | MS2: 3.30"
     },
     {
       "league": "İngiltere Premier Lig",
