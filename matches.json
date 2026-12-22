@@ -1,63 +1,7 @@
 {
-  "last_updated": "2026-12-21T20:50:56.169277",
+  "last_updated": "2026-12-22T05:44:10.718290",
   "source": "Kambi CDN (Genişletilmiş İngiltere Ağı)",
   "matches": [
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Tottenham U21",
-      "away": "Brighton U21",
-      "time": "22:00",
-      "date": "21.12.2026",
-      "odds": "MS1: 5.80 | X: 1.15 | MS2: 12.50"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Wolverhampton Wanderers U21",
-      "away": "Derby County U21",
-      "time": "22:00",
-      "date": "21.12.2026",
-      "odds": "Oran Yok"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Birmingham U21",
-      "away": "Reading U21",
-      "time": "22:00",
-      "date": "21.12.2026",
-      "odds": "Oran Yok"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Everton U21",
-      "away": "West Bromwich Albion U21",
-      "time": "22:00",
-      "date": "21.12.2026",
-      "odds": "Oran Yok"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Leicester City U21",
-      "away": "Chelsea U21",
-      "time": "22:02",
-      "date": "21.12.2026",
-      "odds": "MS1: 1.13 | X: 5.30 | MS2: 31.00"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Redditch",
-      "away": "Worcester City",
-      "time": "22:46",
-      "date": "21.12.2026",
-      "odds": "MS1: 2.90 | X: 2.38 | MS2: 2.80"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "time": "23:00",
-      "date": "21.12.2026",
-      "odds": "MS1: 12.50 | X: 6.00 | MS2: 1.21"
-    },
     {
       "league": "İngiltere Premier Lig",
       "home": "West Ham U21",
@@ -73,6 +17,14 @@
       "time": "22:00",
       "date": "22.12.2026",
       "odds": "MS1: 1.86 | X: 3.95 | MS2: 2.95"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Taunton Town",
+      "away": "Frome Town",
+      "time": "22:45",
+      "date": "22.12.2026",
+      "odds": "MS1: 1.66 | X: 3.90 | MS2: 3.50"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -112,7 +64,7 @@
       "away": "Brentford",
       "time": "18:00",
       "date": "26.12.2026",
-      "odds": "MS1: 4.35 | X: 4.00 | MS2: 1.74"
+      "odds": "MS1: 4.50 | X: 4.10 | MS2: 1.71"
     },
     {
       "league": "İngiltere Premier Lig",
