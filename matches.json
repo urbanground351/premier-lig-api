@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T04:57:34.770626",
+  "last_updated": "2026-12-23T18:43:39.294458",
   "source": "Kambi CDN (Genişletilmiş İngiltere Ağı)",
   "matches": [
     {
@@ -8,7 +8,15 @@
       "away": "Leeds United",
       "time": "15:30",
       "date": "26.12.2026",
-      "odds": "MS1: 2.23 | X: 3.40 | MS2: 3.25"
+      "odds": "MS1: 2.20 | X: 3.40 | MS2: 3.25"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Needham Market",
+      "away": "Leiston FC",
+      "time": "16:00",
+      "date": "26.12.2026",
+      "odds": "MS1: 1.82 | X: 3.60 | MS2: 3.45"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -20,11 +28,35 @@
     },
     {
       "league": "İngiltere Premier Lig",
+      "home": "Warrington Rylands 1906 FC",
+      "away": "Warrington Town FC",
+      "time": "18:00",
+      "date": "26.12.2026",
+      "odds": "MS1: 1.78 | X: 3.60 | MS2: 3.35"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Gainsborough Trinity",
+      "away": "Guiseley",
+      "time": "18:00",
+      "date": "26.12.2026",
+      "odds": "MS1: 2.12 | X: 3.20 | MS2: 2.85"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Avro FC",
+      "away": "Curzon Ashton",
+      "time": "18:00",
+      "date": "26.12.2026",
+      "odds": "MS1: 2.30 | X: 3.30 | MS2: 2.50"
+    },
+    {
+      "league": "İngiltere Premier Lig",
       "home": "Fulham",
       "away": "Brighton",
       "time": "18:00",
       "date": "26.12.2026",
-      "odds": "MS1: 3.85 | X: 3.70 | MS2: 1.92"
+      "odds": "MS1: 4.00 | X: 3.70 | MS2: 1.88"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -32,7 +64,7 @@
       "away": "Sunderland",
       "time": "18:00",
       "date": "26.12.2026",
-      "odds": "MS1: 1.80 | X: 3.55 | MS2: 4.70"
+      "odds": "MS1: 1.82 | X: 3.50 | MS2: 4.60"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -40,7 +72,31 @@
       "away": "Brentford",
       "time": "18:00",
       "date": "26.12.2026",
-      "odds": "MS1: 4.50 | X: 4.10 | MS2: 1.72"
+      "odds": "MS1: 4.70 | X: 4.10 | MS2: 1.68"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Plymouth Parkway F.C",
+      "away": "Taunton Town",
+      "time": "18:00",
+      "date": "26.12.2026",
+      "odds": "MS1: 2.00 | X: 3.55 | MS2: 2.80"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Kettering Town",
+      "away": "Banbury United FC",
+      "time": "18:00",
+      "date": "26.12.2026",
+      "odds": "MS1: 1.71 | X: 3.55 | MS2: 4.00"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Racing Club Warwick",
+      "away": "Leamington FC",
+      "time": "18:00",
+      "date": "26.12.2026",
+      "odds": "MS1: 2.23 | X: 3.35 | MS2: 2.70"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -48,7 +104,7 @@
       "away": "Liverpool",
       "time": "20:30",
       "date": "26.12.2026",
-      "odds": "MS1: 6.25 | X: 4.50 | MS2: 1.50"
+      "odds": "MS1: 6.25 | X: 4.60 | MS2: 1.49"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -64,7 +120,7 @@
       "away": "Chelsea",
       "time": "17:00",
       "date": "27.12.2026",
-      "odds": "MS1: 4.60 | X: 4.30 | MS2: 1.67"
+      "odds": "MS1: 4.90 | X: 4.40 | MS2: 1.62"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -80,7 +136,7 @@
       "away": "Arsenal",
       "time": "22:00",
       "date": "27.12.2026",
-      "odds": "MS1: 7.00 | X: 4.80 | MS2: 1.42"
+      "odds": "MS1: 7.50 | X: 4.75 | MS2: 1.42"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -120,7 +176,7 @@
       "away": "Bournemouth",
       "time": "22:30",
       "date": "30.12.2026",
-      "odds": "MS1: 3.65 | X: 3.80 | MS2: 1.95"
+      "odds": "MS1: 3.65 | X: 3.80 | MS2: 1.94"
     },
     {
       "league": "İngiltere Premier Lig",
