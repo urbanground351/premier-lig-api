@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T05:03:19.947525",
+  "last_updated": "2026-12-24T18:21:43.852509",
   "source": "Kambi CDN (Genişletilmiş İngiltere Ağı)",
   "matches": [
     {
@@ -8,7 +8,15 @@
       "away": "Leeds United",
       "time": "15:30",
       "date": "26.12.2026",
-      "odds": "MS1: 2.15 | X: 3.50 | MS2: 3.35"
+      "odds": "MS1: 2.15 | X: 3.50 | MS2: 3.30"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Hanworth Villa",
+      "away": "Hanwell Town",
+      "time": "16:00",
+      "date": "26.12.2026",
+      "odds": "MS1: 1.78 | X: 3.45 | MS2: 3.50"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -24,7 +32,7 @@
       "away": "Bournemouth",
       "time": "18:00",
       "date": "26.12.2026",
-      "odds": "MS1: 2.15 | X: 3.60 | MS2: 3.20"
+      "odds": "MS1: 2.23 | X: 3.55 | MS2: 3.15"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -40,7 +48,7 @@
       "away": "Guiseley",
       "time": "18:00",
       "date": "26.12.2026",
-      "odds": "MS1: 2.12 | X: 3.20 | MS2: 2.85"
+      "odds": "MS1: 2.95 | X: 3.25 | MS2: 2.02"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -120,7 +128,7 @@
       "away": "Chelsea",
       "time": "17:00",
       "date": "27.12.2026",
-      "odds": "MS1: 4.80 | X: 4.50 | MS2: 1.62"
+      "odds": "MS1: 4.80 | X: 4.40 | MS2: 1.63"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -136,7 +144,7 @@
       "away": "Arsenal",
       "time": "22:00",
       "date": "27.12.2026",
-      "odds": "MS1: 7.50 | X: 4.70 | MS2: 1.43"
+      "odds": "MS1: 7.50 | X: 4.90 | MS2: 1.40"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -176,7 +184,7 @@
       "away": "Bournemouth",
       "time": "22:30",
       "date": "30.12.2026",
-      "odds": "MS1: 3.65 | X: 3.80 | MS2: 1.94"
+      "odds": "MS1: 3.65 | X: 3.90 | MS2: 1.98"
     },
     {
       "league": "İngiltere Premier Lig",
