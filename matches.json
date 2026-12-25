@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T18:21:43.852509",
+  "last_updated": "2026-12-25T04:51:05.422694",
   "source": "Kambi CDN (Genişletilmiş İngiltere Ağı)",
   "matches": [
     {
@@ -32,7 +32,7 @@
       "away": "Bournemouth",
       "time": "18:00",
       "date": "26.12.2026",
-      "odds": "MS1: 2.23 | X: 3.55 | MS2: 3.15"
+      "odds": "MS1: 2.23 | X: 3.50 | MS2: 3.15"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -40,7 +40,7 @@
       "away": "Warrington Town FC",
       "time": "18:00",
       "date": "26.12.2026",
-      "odds": "MS1: 1.78 | X: 3.60 | MS2: 3.35"
+      "odds": "MS1: 1.57 | X: 3.80 | MS2: 4.10"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -52,19 +52,11 @@
     },
     {
       "league": "İngiltere Premier Lig",
-      "home": "Avro FC",
-      "away": "Curzon Ashton",
-      "time": "18:00",
-      "date": "26.12.2026",
-      "odds": "MS1: 2.30 | X: 3.30 | MS2: 2.50"
-    },
-    {
-      "league": "İngiltere Premier Lig",
       "home": "Fulham",
       "away": "Brighton",
       "time": "18:00",
       "date": "26.12.2026",
-      "odds": "MS1: 4.00 | X: 3.70 | MS2: 1.88"
+      "odds": "MS1: 4.10 | X: 3.70 | MS2: 1.85"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -72,7 +64,7 @@
       "away": "Sunderland",
       "time": "18:00",
       "date": "26.12.2026",
-      "odds": "MS1: 1.82 | X: 3.50 | MS2: 4.60"
+      "odds": "MS1: 1.82 | X: 3.50 | MS2: 4.70"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -81,14 +73,6 @@
       "time": "18:00",
       "date": "26.12.2026",
       "odds": "MS1: 4.70 | X: 4.10 | MS2: 1.68"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Plymouth Parkway F.C",
-      "away": "Taunton Town",
-      "time": "18:00",
-      "date": "26.12.2026",
-      "odds": "MS1: 2.00 | X: 3.55 | MS2: 2.80"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -108,11 +92,27 @@
     },
     {
       "league": "İngiltere Premier Lig",
+      "home": "Avro FC",
+      "away": "Curzon Ashton",
+      "time": "18:00",
+      "date": "26.12.2026",
+      "odds": "MS1: 2.30 | X: 3.30 | MS2: 2.50"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Plymouth Parkway F.C",
+      "away": "Taunton Town",
+      "time": "18:00",
+      "date": "26.12.2026",
+      "odds": "MS1: 2.00 | X: 3.55 | MS2: 2.80"
+    },
+    {
+      "league": "İngiltere Premier Lig",
       "home": "Hull City",
       "away": "Liverpool",
       "time": "20:30",
       "date": "26.12.2026",
-      "odds": "MS1: 6.00 | X: 4.50 | MS2: 1.52"
+      "odds": "MS1: 5.80 | X: 4.50 | MS2: 1.52"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -120,7 +120,7 @@
       "away": "Manchester City",
       "time": "23:00",
       "date": "26.12.2026",
-      "odds": "MS1: 3.90 | X: 4.10 | MS2: 1.83"
+      "odds": "MS1: 3.85 | X: 4.00 | MS2: 1.84"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -136,7 +136,7 @@
       "away": "Nottingham Forest",
       "time": "19:30",
       "date": "27.12.2026",
-      "odds": "MS1: 2.07 | X: 3.80 | MS2: 3.30"
+      "odds": "MS1: 2.07 | X: 3.75 | MS2: 3.35"
     },
     {
       "league": "İngiltere Premier Lig",
