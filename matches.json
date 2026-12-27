@@ -1,30 +1,14 @@
 {
-  "last_updated": "2026-12-26T17:23:57.445948",
+  "last_updated": "2026-12-27T04:36:02.520219",
   "source": "Kambi CDN (Genişletilmiş İngiltere Ağı)",
   "matches": [
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Hull City",
-      "away": "Liverpool",
-      "time": "20:30",
-      "date": "26.12.2026",
-      "odds": "MS1: 5.10 | X: 4.40 | MS2: 1.60"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Newcastle United",
-      "away": "Manchester City",
-      "time": "23:00",
-      "date": "26.12.2026",
-      "odds": "MS1: 3.80 | X: 4.00 | MS2: 1.87"
-    },
     {
       "league": "İngiltere Premier Lig",
       "home": "Coventry City",
       "away": "Chelsea",
       "time": "17:00",
       "date": "27.12.2026",
-      "odds": "MS1: 4.75 | X: 4.35 | MS2: 1.63"
+      "odds": "MS1: 5.00 | X: 4.35 | MS2: 1.62"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -32,7 +16,7 @@
       "away": "Nottingham Forest",
       "time": "19:30",
       "date": "27.12.2026",
-      "odds": "MS1: 2.04 | X: 3.75 | MS2: 3.45"
+      "odds": "MS1: 2.02 | X: 3.75 | MS2: 3.45"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -40,7 +24,7 @@
       "away": "Arsenal",
       "time": "22:00",
       "date": "27.12.2026",
-      "odds": "MS1: 8.50 | X: 4.90 | MS2: 1.38"
+      "odds": "MS1: 8.50 | X: 5.00 | MS2: 1.36"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -64,7 +48,7 @@
       "away": "Leeds United",
       "time": "22:30",
       "date": "29.12.2026",
-      "odds": "MS1: 4.90 | X: 3.80 | MS2: 1.76"
+      "odds": "MS1: 4.50 | X: 3.65 | MS2: 1.80"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -72,7 +56,15 @@
       "away": "Brighton",
       "time": "22:30",
       "date": "29.12.2026",
-      "odds": "MS1: 2.60 | X: 3.65 | MS2: 2.65"
+      "odds": "MS1: 2.75 | X: 3.60 | MS2: 2.55"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Leek Town",
+      "away": "Alfreton Town",
+      "time": "22:45",
+      "date": "29.12.2026",
+      "odds": "MS1: 2.23 | X: 3.20 | MS2: 2.65"
     },
     {
       "league": "İngiltere Premier Lig",
