@@ -1,70 +1,14 @@
 {
-  "last_updated": "2026-12-30T19:06:10.469024",
+  "last_updated": "2026-12-31T05:13:46.152851",
   "source": "Kambi CDN (Genişletilmiş İngiltere Ağı)",
   "matches": [
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Fulham",
-      "away": "Arsenal",
-      "time": "22:30",
-      "date": "30.12.2026",
-      "odds": "MS1: 7.50 | X: 4.00 | MS2: 1.50"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Crystal Palace",
-      "away": "Bournemouth",
-      "time": "22:30",
-      "date": "30.12.2026",
-      "odds": "MS1: 3.55 | X: 3.50 | MS2: 2.08"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Coventry City",
-      "away": "Brentford",
-      "time": "22:30",
-      "date": "30.12.2026",
-      "odds": "MS1: 4.25 | X: 4.10 | MS2: 1.75"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Newcastle United",
-      "away": "Nottingham Forest",
-      "time": "22:30",
-      "date": "30.12.2026",
-      "odds": "MS1: 1.89 | X: 3.65 | MS2: 4.00"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Manchester United",
-      "away": "Sunderland",
-      "time": "22:30",
-      "date": "30.12.2026",
-      "odds": "MS1: 1.53 | X: 4.30 | MS2: 6.10"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Aston Villa",
-      "away": "Liverpool",
-      "time": "23:15",
-      "date": "30.12.2026",
-      "odds": "MS1: 2.43 | X: 3.75 | MS2: 2.65"
-    },
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Ipswich Town",
-      "away": "Chelsea",
-      "time": "23:15",
-      "date": "30.12.2026",
-      "odds": "MS1: 5.30 | X: 3.85 | MS2: 1.67"
-    },
     {
       "league": "İngiltere Premier Lig",
       "home": "Leeds United",
       "away": "Everton",
       "time": "23:00",
       "date": "01.01.2027",
-      "odds": "MS1: 1.81 | X: 3.60 | MS2: 4.50"
+      "odds": "MS1: 1.76 | X: 3.65 | MS2: 4.75"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -72,7 +16,7 @@
       "away": "Manchester United",
       "time": "15:30",
       "date": "02.01.2027",
-      "odds": "MS1: 1.68 | X: 4.20 | MS2: 4.60"
+      "odds": "MS1: 1.84 | X: 4.00 | MS2: 4.10"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -80,7 +24,7 @@
       "away": "Gainsborough Trinity",
       "time": "18:00",
       "date": "02.01.2027",
-      "odds": "MS1: 2.05 | X: 3.10 | MS2: 3.05"
+      "odds": "MS1: 1.68 | X: 3.30 | MS2: 4.00"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -192,7 +136,7 @@
       "away": "Aston Villa",
       "time": "20:30",
       "date": "02.01.2027",
-      "odds": "MS1: 2.20 | X: 3.60 | MS2: 3.10"
+      "odds": "MS1: 2.33 | X: 3.70 | MS2: 2.95"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -200,7 +144,7 @@
       "away": "Newcastle United",
       "time": "17:00",
       "date": "03.01.2027",
-      "odds": "MS1: 1.87 | X: 4.00 | MS2: 4.00"
+      "odds": "MS1: 1.78 | X: 4.00 | MS2: 4.20"
     },
     {
       "league": "İngiltere Premier Lig",
