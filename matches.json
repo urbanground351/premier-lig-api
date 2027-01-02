@@ -1,22 +1,30 @@
 {
-  "last_updated": "2027-01-01T19:30:04.430245",
+  "last_updated": "2027-01-02T05:01:04.790538",
   "source": "Kambi CDN (Genişletilmiş İngiltere Ağı)",
   "matches": [
-    {
-      "league": "İngiltere Premier Lig",
-      "home": "Leeds United",
-      "away": "Everton",
-      "time": "23:00",
-      "date": "01.01.2027",
-      "odds": "MS1: 1.77 | X: 3.55 | MS2: 4.80"
-    },
     {
       "league": "İngiltere Premier Lig",
       "home": "Brighton",
       "away": "Manchester United",
       "time": "15:30",
       "date": "02.01.2027",
-      "odds": "MS1: 1.75 | X: 4.30 | MS2: 4.10"
+      "odds": "MS1: 1.76 | X: 4.25 | MS2: 4.10"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Redcar Athletic",
+      "away": "Stockton Town FC",
+      "time": "18:00",
+      "date": "02.01.2027",
+      "odds": "MS1: 1.52 | X: 3.85 | MS2: 4.60"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Guiseley",
+      "away": "AFC Emley",
+      "time": "18:00",
+      "date": "02.01.2027",
+      "odds": "MS1: 1.27 | X: 4.80 | MS2: 7.00"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -32,7 +40,15 @@
       "away": "Leek Town",
       "time": "18:00",
       "date": "02.01.2027",
-      "odds": "MS1: 2.23 | X: 3.25 | MS2: 2.60"
+      "odds": "MS1: 2.07 | X: 3.25 | MS2: 2.85"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Quorn FC",
+      "away": "Ilkeston FC",
+      "time": "18:00",
+      "date": "02.01.2027",
+      "odds": "MS1: 1.57 | X: 3.90 | MS2: 4.10"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -56,7 +72,7 @@
       "away": "Hull City",
       "time": "18:00",
       "date": "02.01.2027",
-      "odds": "MS1: 1.98 | X: 3.30 | MS2: 4.10"
+      "odds": "MS1: 2.00 | X: 3.25 | MS2: 4.10"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -65,6 +81,14 @@
       "time": "18:00",
       "date": "02.01.2027",
       "odds": "MS1: 1.85 | X: 3.55 | MS2: 3.20"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Stratford Town",
+      "away": "Racing Club Warwick",
+      "time": "18:00",
+      "date": "02.01.2027",
+      "odds": "MS1: 1.98 | X: 3.45 | MS2: 3.10"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -108,11 +132,59 @@
     },
     {
       "league": "İngiltere Premier Lig",
+      "home": "Gosport Borough",
+      "away": "Sholing FC",
+      "time": "18:00",
+      "date": "02.01.2027",
+      "odds": "MS1: 2.23 | X: 3.40 | MS2: 2.50"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Whyteleafe",
+      "away": "Ramsgate",
+      "time": "18:00",
+      "date": "02.01.2027",
+      "odds": "MS1: 2.88 | X: 3.55 | MS2: 1.97"
+    },
+    {
+      "league": "İngiltere Premier Lig",
       "home": "Evesham United",
       "away": "Gloucester City",
       "time": "18:00",
       "date": "02.01.2027",
-      "odds": "MS1: 3.50 | X: 3.45 | MS2: 1.78"
+      "odds": "MS1: 3.90 | X: 3.55 | MS2: 1.67"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Enfield Town",
+      "away": "Wingate & Finchley",
+      "time": "18:00",
+      "date": "02.01.2027",
+      "odds": "MS1: 1.40 | X: 4.30 | MS2: 5.40"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Chatham Town",
+      "away": "Dartford",
+      "time": "18:00",
+      "date": "02.01.2027",
+      "odds": "MS1: 2.63 | X: 3.25 | MS2: 2.23"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "Hanwell Town",
+      "away": "Berkhamsted FC",
+      "time": "18:00",
+      "date": "02.01.2027",
+      "odds": "MS1: 2.40 | X: 3.15 | MS2: 2.48"
+    },
+    {
+      "league": "İngiltere Premier Lig",
+      "home": "St Albans City",
+      "away": "Cheshunt",
+      "time": "18:00",
+      "date": "02.01.2027",
+      "odds": "MS1: 1.40 | X: 4.35 | MS2: 5.25"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -148,11 +220,19 @@
     },
     {
       "league": "İngiltere Premier Lig",
+      "home": "Chertsey Town",
+      "away": "Hanworth Villa",
+      "time": "18:00",
+      "date": "02.01.2027",
+      "odds": "MS1: 2.70 | X: 3.50 | MS2: 2.07"
+    },
+    {
+      "league": "İngiltere Premier Lig",
       "home": "Bournemouth",
       "away": "Aston Villa",
       "time": "20:30",
       "date": "02.01.2027",
-      "odds": "MS1: 2.23 | X: 3.65 | MS2: 3.00"
+      "odds": "MS1: 2.14 | X: 3.65 | MS2: 3.20"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -168,7 +248,7 @@
       "away": "Tottenham",
       "time": "19:30",
       "date": "03.01.2027",
-      "odds": "MS1: 1.63 | X: 4.25 | MS2: 5.00"
+      "odds": "MS1: 1.64 | X: 4.20 | MS2: 5.00"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -200,7 +280,7 @@
       "away": "Aston Villa",
       "time": "22:30",
       "date": "05.01.2027",
-      "odds": "MS1: 2.88 | X: 3.60 | MS2: 2.45"
+      "odds": "MS1: 3.00 | X: 3.50 | MS2: 2.32"
     },
     {
       "league": "İngiltere Premier Lig",
@@ -248,7 +328,7 @@
       "away": "Newcastle United",
       "time": "23:00",
       "date": "07.01.2027",
-      "odds": "MS1: 2.10 | X: 3.85 | MS2: 3.15"
+      "odds": "MS1: 2.02 | X: 3.90 | MS2: 3.35"
     }
   ]
 }
